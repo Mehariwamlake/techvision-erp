@@ -3,7 +3,7 @@ name: Build Image
 on:
   push:
     branches:
-      - develop
+      - main
 
 
   workflow_dispatch:
