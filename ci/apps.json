@@ -12,12 +12,20 @@
     "url": "https://github.com/frappe/education",
     "branch": "version-16"
   },
-   {
-    "url": "https://github.com/Mehariwamlake/payments",
-    "branch": "develop"
-  },
   {
     "url": "https://github.com/frappe/lms",
     "branch": "main"
+  },
+  {
+    "url": "https://github.com/Tech-Vision-PLC/payment",
+    "branch": "develop"
+  },
+  {
+    "url": "https://github.com/Tech-Vision-PLC/lms",
+    "branch": "develop"
+  },
+  {
+    "url": "https://github.com/dagmawi122/dsa_app",
+    "branch": "develop"
   }
 ]
