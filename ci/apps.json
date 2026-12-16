@@ -13,10 +13,6 @@
     "branch": "version-16"
   },
   {
-    "url": "https://github.com/frappe/lms",
-    "branch": "main"
-  },
-  {
     "url": "https://github.com/Tech-Vision-PLC/payment",
     "branch": "develop"
   },
